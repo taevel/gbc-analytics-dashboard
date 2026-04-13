@@ -1,0 +1,25 @@
+# .gitignore
+
+# Next.js
+.next/
+out/
+dist/
+
+# Зависимости
+node_modules/
+.pnpm/
+
+# Локальные конфиги и секреты
+.env*.local
+.vercel/
+.vscode/
+.idea/
+
+# Логи и кэш
+*.log
+npm-debug.log*
+.pnp.*
+
+# OS
+.DS_Store
+Thumbs.db

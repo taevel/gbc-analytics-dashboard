@@ -1,0 +1,21 @@
+{
+  "name": "gbc-analytics-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "upload-orders": "node --env-file=.env.local scripts/upload-orders.mjs",
+    "sync-supabase": "node --env-file=.env.local scripts/sync-supabase.mjs",
+    "setup-telegram": "node --env-file=.env.local scripts/setup-telegram.mjs",
+    "test-webhook": "node --env-file=.env.local scripts/test-webhook.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18",
+    "@supabase/supabase-js": "^2.43.1",
+    "recharts": "^2.12.7"
+  }
+}
